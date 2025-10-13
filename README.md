@@ -1,5 +1,5 @@
 # AssetRegistryTool
-UE 5.4.4 AssetRegistry.bin 合并工具（merge）
+UE 5.5.3 AssetRegistry.bin 合并工具（merge）
 
 合并两个 AssetRegistry.bin 的插件，需要新建一个c++的UE5.4.4的工程，将插件源码放到Plugins 右击工程文件，生成VS工程，使用VS2022 编译生成插件
 
